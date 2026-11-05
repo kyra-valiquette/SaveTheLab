@@ -36,5 +36,6 @@ public class FirstPerson : MonoBehaviour
         transform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
 
         playerBody.Rotate(0f, mouseX, 0f);
+
     }
 }
