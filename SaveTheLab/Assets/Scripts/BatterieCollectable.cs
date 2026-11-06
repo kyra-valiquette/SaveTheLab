@@ -30,7 +30,7 @@ public class BatterieCollectable : MonoBehaviour
         // GestionnaireJeu3D dans la scène.
         // Conserver sa référence dans la variable gestionnaire.
         gestionnaire =
-            FindFirstObjectByType<GestionnaireJeu3D>();
+            FindAnyObjectByType<GestionnaireJeu3D>();
     }
 
     // OnTriggerEnter() est appelée par Unity lorsqu'un

@@ -1,36 +1,36 @@
 m_ProjectFiles:
   m_ManifestFileStatus:
-    m_FilePath: C:/Users/6310411/Downloads/RobotExplorateur3D_Semaine9/Packages/manifest.json
+    m_FilePath: "C:/Users/kyrav/OneDrive/Documents/JeuxVid\xE9osFinal/SaveTheLab/Packages/manifest.json"
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639282815920000000
-    m_Hash: 129855865
+      ticks: 639295435682263419
+    m_Hash: 413379649
   m_LockFileStatus:
-    m_FilePath: C:/Users/6310411/Downloads/RobotExplorateur3D_Semaine9/Packages/packages-lock.json
+    m_FilePath: "C:/Users/kyrav/OneDrive/Documents/JeuxVid\xE9osFinal/SaveTheLab/Packages/packages-lock.json"
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639282815920000000
-    m_Hash: 2586705924
+      ticks: 639295436139422229
+    m_Hash: 1216222826
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
   m_LocalFileStatus: []
-m_ProjectPath: C:/Users/6310411/Downloads/RobotExplorateur3D_Semaine9/Packages
-m_EditorVersion: 6000.2.2f1 (ea398eefe1c2)
+m_ProjectPath: "C:/Users/kyrav/OneDrive/Documents/JeuxVid\xE9osFinal/SaveTheLab/Packages"
+m_EditorVersion: 6000.4.5f1 (cc83ebd631f8)
 m_ResolvedPackages:
-- packageId: com.unity.collab-proxy@2.8.2
+- packageId: com.unity.collab-proxy@2.12.4
   testable: 0
   isDirectDependency: 1
-  version: 2.8.2
+  version: 2.12.4
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.collab-proxy@c854d1f7d97f
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.collab-proxy@0b1559bcd34e"
   assetPath: Packages/com.unity.collab-proxy
   name: com.unity.collab-proxy
-  displayName: Version Control
+  displayName: Unity Version Control
   author:
     name: 
     email: 
@@ -138,23 +138,13 @@ m_ResolvedPackages:
     - 2.13.6
     - 2.14.0
     compatible:
-    - 2.8.2
-    - 2.9.1
-    - 2.9.2
-    - 2.9.3
-    - 2.10.0
-    - 2.10.1
-    - 2.10.2
-    - 2.11.2
-    - 2.11.3
-    - 2.11.4
     - 2.12.4
     - 2.13.3
     - 2.13.4
     - 2.13.5
     - 2.13.6
     - 2.14.0
-    recommended: 2.8.2
+    recommended: 2.12.4
     deprecated: []
   dependencies: []
   resolvedDependencies: []
@@ -189,16 +179,16 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638822079721750000
-  documentationUrl: https://docs.unity3d.com/Packages/com.unity.collab-proxy@2.8/manual/index.html
+  datePublishedTicks: 639093537468220000
+  documentationUrl: https://docs.unity3d.com/Packages/com.unity.collab-proxy@2.12/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.cloud.collaborate.git
-    revision: c1fbc35e6bbae1ac0e9a3481e441dfdb3602b5ef
+    revision: 4d24fbc0581e7fec760c9c8eef7517e1e1195f9e
     path: 
   unityLifecycle:
-    version: 2.8.2
+    version: 2.12.4
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -209,15 +199,48 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"- Fixed false positive error showing in console if
-    creating a workspace from the Hub with a version of the Unity Editor shipping
-    with a default Version Control package older than version 2.7.1."}'
+  upmReserved: '{"changelog":"### Added\n\n- Added a new Branch Explorer to visualize
+    and navigate branches.\n- Added \"Add to Source Control\" and \"Undo Changes\"
+    actions for folders from the Project browser and Inspector.\n- Added support
+    in the merge view to partially apply a shelve.\n- Added persistence for all splitter
+    positions across window reloads and sessions.\n- Added the F2 keyboard shortcut
+    to rename branches and labels.\n\n### Changed\n\n- Improved text field focus
+    behavior across dialogs for more consistent keyboard workflows.\n- Improved the
+    empty state in the Pending Changes view.\n- Delayed workspace creation when opening
+    projects from the Unity Hub.\n- Updated new project initialization to perform
+    a full initial checkin.\n- Prevented connecting a project to a different organization
+    by mistake.\n- Added changeset and label icons to the status bar.\n- Updated
+    the macOS hide shortcut to Cmd+Shift+H.\n\n### Fixed\n\n- Fixed the labels context
+    menu not opening when the table is empty.\n- Fixed the branches context menu
+    not opening when the table is empty.\n- Fixed the status bar turning gray after
+    exiting Play Mode.\n- Fixed issues in the changeset-by-changeset diff from the
+    branches view.\n- Fixed blurry icons in the Explore Repositories window.\n- Fixed
+    the New Branch button failing when the current selection is a changeset or label.\n-
+    Fixed validation messages alignment in the Unity Version Control window.\n- Fixed
+    the Checkin dialog not auto-focusing the comment field.\n- Fixed button capitalization
+    in the Unity Version Control window to match Unity standards.\n- Fixed and localized
+    the Checkin dialog progress label.\n- Fixed a NullReferenceException when opening
+    history from a branch diff.\n- Fixed a potential NullReferenceException in the
+    changeset-by-changeset diff panel.\n- Fixed a layout exception when right-clicking
+    Pending Changes in the side bar.\n- Fixed the Unity Version Control window during
+    Create Workspace to refresh without requiring mouse movement."}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: c854d1f7d97fbe1905f3e3591ded6fe77d96e654
+  fingerprint: 0b1559bcd34e3fee21f770e54e68e58e80eae214
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 2.8.2
+    minimumPackageVersion: 2.12.4
     minimumUnityVersion: 2021.3.0f1
   compliance:
     status: 0
@@ -230,7 +253,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.2
   source: 2
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.feature.development@767aadbc6eb7
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.feature.development@767aadbc6eb7"
   assetPath: Packages/com.unity.feature.development
   name: com.unity.feature.development
   displayName: Engineering
@@ -269,7 +292,7 @@ m_ResolvedPackages:
   - name: com.unity.ide.visualstudio
     version: 2.0.28
   - name: com.unity.test-framework
-    version: 1.5.1
+    version: 1.6.0
   - name: com.unity.ext.nunit
     version: 2.0.5
   - name: com.unity.modules.imgui
@@ -279,13 +302,13 @@ m_ResolvedPackages:
   - name: com.unity.ide.rider
     version: 3.0.40
   - name: com.unity.editorcoroutines
-    version: 1.0.1
+    version: 1.1.0
   - name: com.unity.performance.profile-analyzer
-    version: 1.2.4
+    version: 1.3.4
   - name: com.unity.testtools.codecoverage
-    version: 1.2.7
+    version: 1.3.0
   - name: com.unity.settings-manager
-    version: 2.1.0
+    version: 2.1.1
   keywords: []
   registry:
     id: main
@@ -323,6 +346,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: '{"quickstart":"https://docs.unity3d.com/Documentation/Manual/DeveloperToolsFeature.html"}'
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 767aadbc6eb72681a4ca807c8fa248e0230a0cef
@@ -341,7 +375,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.2.5
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.ide.vscode@82e68656b7bd
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.ide.vscode@82e68656b7bd"
   assetPath: Packages/com.unity.ide.vscode
   name: com.unity.ide.vscode
   displayName: Visual Studio Code Editor
@@ -426,6 +460,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 82e68656b7bdc5da8beb1fbaf1bb4ecf13456d51
@@ -439,12 +484,12 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.test-framework@1.5.1
+- packageId: com.unity.test-framework@1.6.0
   testable: 0
   isDirectDependency: 1
-  version: 1.5.1
+  version: 1.6.0
   source: 2
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.test-framework@a6f5be5f149c
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.test-framework@76560ee600cb"
   assetPath: Packages/com.unity.test-framework
   name: com.unity.test-framework
   displayName: Test Framework
@@ -458,10 +503,10 @@ m_ResolvedPackages:
   errors: []
   versions:
     all:
-    - 1.5.1
+    - 1.6.0
     compatible:
-    - 1.5.1
-    recommended: 1.5.1
+    - 1.6.0
+    recommended: 1.6.0
     deprecated: []
   dependencies:
   - name: com.unity.ext.nunit
@@ -504,7 +549,7 @@ m_ResolvedPackages:
     revision: 
     path: 
   unityLifecycle:
-    version: 1.5.1
+    version: 1.6.0
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -516,112 +561,36 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: a6f5be5f149c799640cce1ac6aa4057426adc0c7
+  fingerprint: 76560ee600cb07c29e08760be4a5c75da65a9d9e
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 1.5.1
-    minimumUnityVersion: 2022.3.0a1
+    minimumPackageVersion: 1.6.0
+    minimumUnityVersion: 6000.0.44f1
   compliance:
     status: 0
     violation:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.textmeshpro@5.0.0
+- packageId: com.unity.timeline@1.8.12
   testable: 0
   isDirectDependency: 1
-  version: 5.0.0
-  source: 2
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.textmeshpro@53f43edfd2e0
-  assetPath: Packages/com.unity.textmeshpro
-  name: com.unity.textmeshpro
-  displayName: TextMeshPro
-  author:
-    name: 
-    email: 
-    url: 
-  category: Text Rendering
-  type: shim
-  description: This package is no longer supported. TextMeshPro functionalities are
-    now included in the com.unity.ugui package. To continue using them, consider
-    adding it to your project dependencies.
-  errors: []
-  versions:
-    all:
-    - 5.0.0
-    compatible: []
-    recommended: 
-    deprecated: []
-  dependencies:
-  - name: com.unity.ugui
-    version: 2.0.0
-  resolvedDependencies:
-  - name: com.unity.ugui
-    version: 2.0.0
-  - name: com.unity.modules.ui
-    version: 1.0.0
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-    configSource: 0
-    compliance:
-      status: 0
-      violations: []
-  hideInEditor: 1
-  entitlements:
-    licensingModel: 0
-  isAssetStorePackage: 0
-  datePublishedTicks: 0
-  documentationUrl: 
-  hasRepository: 0
-  repository:
-    type: 
-    url: 
-    revision: 
-    path: 
-  unityLifecycle:
-    version: 
-    nextVersion: 
-    recommendedVersion: 
-    isDeprecated: 1
-    deprecationMessage: This package is no longer supported. TextMeshPro functionalities
-      are now included in the com.unity.ugui package. To continue using them, consider
-      adding it to your project dependencies.
-    isDiscoverable: 0
-  isDeprecated: 0
-  deprecationMessage: 
-  git:
-    hash: 
-    revision: 
-  upmReserved: 
-  assetStore:
-    productId: 
-  fingerprint: 53f43edfd2e0bf2438ca6e2038ba12107a181253
-  editorCompatibility:
-    compatibilityLevel: 0
-    minimumPackageVersion: 
-    minimumUnityVersion: 2023.2.0a1
-  compliance:
-    status: 0
-    violation:
-      scopePatternExpression: 
-      message: 
-      readMoreLink: 
-- packageId: com.unity.timeline@1.8.7
-  testable: 0
-  isDirectDependency: 1
-  version: 1.8.7
+  version: 1.8.12
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.timeline@c58b4ee65782
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.timeline@8cd8509afae5"
   assetPath: Packages/com.unity.timeline
   name: com.unity.timeline
   displayName: Timeline
@@ -630,7 +599,7 @@ m_ResolvedPackages:
     email: 
     url: 
   category: 
-  type: assets
+  type: 
   description: Use Unity Timeline to create cinematic content, game-play sequences,
     audio sequences, and complex particle effects.
   errors: []
@@ -730,9 +699,6 @@ m_ResolvedPackages:
     - 1.8.12
     - 1.8.13
     compatible:
-    - 1.8.9
-    - 1.8.10
-    - 1.8.11
     - 1.8.12
     - 1.8.13
     recommended: 1.8.13
@@ -776,16 +742,16 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638524833900000000
+  datePublishedTicks: 639096350260850000
   documentationUrl: https://docs.unity3d.com/Packages/com.unity.timeline@1.8/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.timeline.git
-    revision: d6432ca638481c3d0e4c01f87f9cdbe3c4b1d529
+    revision: ebb3d9b85ccc1dba717b152782ebb2c5251ac79e
     path: 
   unityLifecycle:
-    version: 1.8.9
+    version: 1.8.12
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -796,24 +762,26 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Added\n\n- Released ronl-workflow-custom-marker.md
-    Added a new workflow to the Timeline Workflows documentation:\n- Released ronl-workflow-custom-marker.md
-    The `Create a custom Notes marker` workflow demonstrates how to create a custom
-    marker for adding notes to Timeline instances. This workflow also demonstrates
-    how to change the default appearance of a custom marker with scripting and a
-    Unity Style Sheet (USS).\n\n### Fixed\n\n- Fixed bug where using , and . (<>)
-    to step frames in the Animation Window while the Timeline Window was linked would
-    sometimes not work. [IN-56667](https://unity3d.atlassian.net/servicedesk/customer/portal/2/IN-56667)\n-
-    When the Timeline and Animation windows are linked and the Timeline Window is
-    active, moving the playhead in the Timeline Window will cause the animation window
-    to repaint immediately."}'
+  upmReserved: '{"changelog":"### Fixed\n\n- Fix double clicking on TimelineAsset
+    or console log throwing an error on 6000.0 (UUM-136605)"}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: c58b4ee65782ad38338e29f7ee67787cb6998f04
+  fingerprint: 8cd8509afae5d2655af4657a214db1b563c28425
   editorCompatibility:
-    compatibilityLevel: 1
-    minimumPackageVersion: 1.8.9
-    minimumUnityVersion: 2019.3.0a1
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.8.12
+    minimumUnityVersion: 2022.3
   compliance:
     status: 0
     violation:
@@ -825,20 +793,20 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 2.0.0
   source: 2
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.ugui@754dbde2be27
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.ugui@d8a2716f3013"
   assetPath: Packages/com.unity.ugui
   name: com.unity.ugui
-  displayName: Unity UI
+  displayName: uGUI
   author:
     name: 
     email: 
     url: 
   category: 
   type: 
-  description: "Unity UI is a set of tools for developing user interfaces for games
-    and applications. It is a GameObject-based UI system that uses Components and
-    the Game View to arrange, position, and style user interfaces. \u200B You cannot
-    use Unity UI to create or change user interfaces in the Unity Editor."
+  description: "uGUI (Unity UI) is a set of tools for developing user interfaces
+    for games and applications. It is a GameObject-based UI system that uses Components
+    and the Game View to arrange, position, and style user interfaces. \u200B You
+    cannot use Unity UI to create or change user interfaces in the Unity Editor."
   errors: []
   versions:
     all:
@@ -903,13 +871,118 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: 754dbde2be278c90c6f2804c14a59bb1c6cff4ba
+  fingerprint: d8a2716f30132e533c8f0cd850b4ba55bd18c2a6
   editorCompatibility:
     compatibilityLevel: 0
     minimumPackageVersion: 2.0.0
-    minimumUnityVersion: 2019.2.0a1
+    minimumUnityVersion: 2019.2
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.modules.adaptiveperformance@1.0.0
+  testable: 0
+  isDirectDependency: 1
+  version: 1.0.0
+  source: 2
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.adaptiveperformance"
+  assetPath: Packages/com.unity.modules.adaptiveperformance
+  name: com.unity.modules.adaptiveperformance
+  displayName: Adaptive Performance
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: module
+  description: 'Adaptive Performance is a built-in module that allows users to adjust
+    settings based on performance metrics. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AdaptivePerformanceModule.html'
+  errors: []
+  versions:
+    all:
+    - 1.0.0
+    compatible:
+    - 1.0.0
+    recommended: 1.0.0
+    deprecated: []
+  dependencies:
+  - name: com.unity.modules.subsystems
+    version: 1.0.0
+  resolvedDependencies:
+  - name: com.unity.modules.subsystems
+    version: 1.0.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 1.0.0
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 1
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: 
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.0.0
+    minimumUnityVersion: 
   compliance:
     status: 0
     violation:
@@ -921,7 +994,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.animation
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.animation"
   assetPath: Packages/com.unity.modules.animation
   name: com.unity.modules.animation
   displayName: Animation
@@ -980,6 +1053,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -998,7 +1082,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.audio
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.audio"
   assetPath: Packages/com.unity.modules.audio
   name: com.unity.modules.audio
   displayName: Audio
@@ -1057,6 +1141,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1075,7 +1170,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.jsonserialize
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.jsonserialize"
   assetPath: Packages/com.unity.modules.jsonserialize
   name: com.unity.modules.jsonserialize
   displayName: JSONSerialize
@@ -1134,6 +1229,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1152,7 +1258,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.particlesystem
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.particlesystem"
   assetPath: Packages/com.unity.modules.particlesystem
   name: com.unity.modules.particlesystem
   displayName: Particle System
@@ -1211,6 +1317,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1229,7 +1346,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.physics"
   assetPath: Packages/com.unity.modules.physics
   name: com.unity.modules.physics
   displayName: Physics
@@ -1288,6 +1405,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1306,7 +1434,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.terrain
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.terrain"
   assetPath: Packages/com.unity.modules.terrain
   name: com.unity.modules.terrain
   displayName: Terrain
@@ -1365,6 +1493,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1383,7 +1522,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.terrainphysics
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.terrainphysics"
   assetPath: Packages/com.unity.modules.terrainphysics
   name: com.unity.modules.terrainphysics
   displayName: Terrain Physics
@@ -1450,6 +1589,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1468,7 +1618,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ui
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.ui"
   assetPath: Packages/com.unity.modules.ui
   name: com.unity.modules.ui
   displayName: UI
@@ -1527,6 +1677,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1545,7 +1706,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.uielements
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.uielements"
   assetPath: Packages/com.unity.modules.uielements
   name: com.unity.modules.uielements
   displayName: UIElements
@@ -1624,6 +1785,212 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: 
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.0.0
+    minimumUnityVersion: 
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.modules.vectorgraphics@1.0.0
+  testable: 0
+  isDirectDependency: 1
+  version: 1.0.0
+  source: 2
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.vectorgraphics"
+  assetPath: Packages/com.unity.modules.vectorgraphics
+  name: com.unity.modules.vectorgraphics
+  displayName: Vector Graphics
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: module
+  description: 
+  errors: []
+  versions:
+    all:
+    - 1.0.0
+    compatible:
+    - 1.0.0
+    recommended: 1.0.0
+    deprecated: []
+  dependencies:
+  - name: com.unity.modules.uielements
+    version: 1.0.0
+  - name: com.unity.modules.imageconversion
+    version: 1.0.0
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  resolvedDependencies:
+  - name: com.unity.modules.uielements
+    version: 1.0.0
+  - name: com.unity.modules.ui
+    version: 1.0.0
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  - name: com.unity.modules.hierarchycore
+    version: 1.0.0
+  - name: com.unity.modules.physics
+    version: 1.0.0
+  - name: com.unity.modules.imageconversion
+    version: 1.0.0
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 1.0.0
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 1
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: 
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.0.0
+    minimumUnityVersion: 
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.modules.imageconversion@1.0.0
+  testable: 0
+  isDirectDependency: 0
+  version: 1.0.0
+  source: 2
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.imageconversion"
+  assetPath: Packages/com.unity.modules.imageconversion
+  name: com.unity.modules.imageconversion
+  displayName: Image Conversion
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: module
+  description: 'The ImageConversion module implements the ImageConversion class which
+    provides helper methods for converting image data. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ImageConversionModule.html'
+  errors: []
+  versions:
+    all:
+    - 1.0.0
+    compatible:
+    - 1.0.0
+    recommended: 1.0.0
+    deprecated: []
+  dependencies: []
+  resolvedDependencies: []
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 1.0.0
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 1
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1642,7 +2009,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imgui
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.imgui"
   assetPath: Packages/com.unity.modules.imgui
   name: com.unity.modules.imgui
   displayName: IMGUI
@@ -1701,6 +2068,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1719,7 +2097,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.hierarchycore
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.hierarchycore"
   assetPath: Packages/com.unity.modules.hierarchycore
   name: com.unity.modules.hierarchycore
   displayName: Hierarchy Core
@@ -1778,6 +2156,109 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
+  assetStore:
+    productId: 
+  fingerprint: 
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.0.0
+    minimumUnityVersion: 
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.modules.subsystems@1.0.0
+  testable: 0
+  isDirectDependency: 0
+  version: 1.0.0
+  source: 2
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.subsystems"
+  assetPath: Packages/com.unity.modules.subsystems
+  name: com.unity.modules.subsystems
+  displayName: Subsystems
+  author:
+    name: 
+    email: 
+    url: 
+  category: 
+  type: module
+  description: 'The Subsystem module contains the definitions and runtime support
+    for general subsystems in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.SubsystemsModule.html'
+  errors: []
+  versions:
+    all:
+    - 1.0.0
+    compatible:
+    - 1.0.0
+    recommended: 1.0.0
+    deprecated: []
+  dependencies:
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  resolvedDependencies:
+  - name: com.unity.modules.jsonserialize
+    version: 1.0.0
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1796,7 +2277,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 1.0.0
   source: 2
-  resolvedPath: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.director
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.modules.director"
   assetPath: Packages/com.unity.modules.director
   name: com.unity.modules.director
   displayName: Director
@@ -1863,6 +2344,17 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: 
@@ -1881,7 +2373,7 @@ m_ResolvedPackages:
   isDirectDependency: 0
   version: 2.0.5
   source: 2
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.ext.nunit@031a54704bff
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.ext.nunit@d8c07649098d"
   assetPath: Packages/com.unity.ext.nunit
   name: com.unity.ext.nunit
   displayName: Custom NUnit
@@ -1943,13 +2435,24 @@ m_ResolvedPackages:
     hash: 
     revision: 
   upmReserved: 
+  signature:
+    status: 0
+    reason: 
+    attestation:
+      format: 
+      publishingChannel: 
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: 031a54704bffe39e6a0324909f8eaa4565bdebf2
+  fingerprint: d8c07649098d3936da4c8ab500960c1776b44592
   editorCompatibility:
     compatibilityLevel: 0
     minimumPackageVersion: 2.0.5
-    minimumUnityVersion: 2019.4.0a1
+    minimumUnityVersion: 2019.4
   compliance:
     status: 0
     violation:
@@ -1961,7 +2464,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 2.0.28
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.ide.visualstudio@b5edea5f33f4"
   assetPath: Packages/com.unity.ide.visualstudio
   name: com.unity.ide.visualstudio
   displayName: Visual Studio Editor
@@ -2008,9 +2511,6 @@ m_ResolvedPackages:
     - 2.0.28
     - 2.0.29
     compatible:
-    - 2.0.23
-    - 2.0.25
-    - 2.0.26
     - 2.0.27
     - 2.0.28
     - 2.0.29
@@ -2021,7 +2521,7 @@ m_ResolvedPackages:
     version: 1.1.33
   resolvedDependencies:
   - name: com.unity.test-framework
-    version: 1.5.1
+    version: 1.6.0
   - name: com.unity.ext.nunit
     version: 2.0.5
   - name: com.unity.modules.imgui
@@ -2053,7 +2553,7 @@ m_ResolvedPackages:
     revision: 42b6d0ca1fd84c87fe13d17234820429db9019c7
     path: 
   unityLifecycle:
-    version: 2.0.23
+    version: 2.0.27
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -2068,13 +2568,24 @@ m_ResolvedPackages:
     using `SDK-Style` project generation.\n- Allow customization of `nullable` when
     using a `rsp` file.\n\nIntegration:\n\n- Fix Visual Studio Code version detection
     for installations using the per-commit versioned resources layout."}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: b5edea5f33f465d32f460eacd830347ed935b65f
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 2.0.23
-    minimumUnityVersion: 2021.3.0a1
+    minimumPackageVersion: 2.0.27
+    minimumUnityVersion: 2021.3
   compliance:
     status: 0
     violation:
@@ -2086,7 +2597,7 @@ m_ResolvedPackages:
   isDirectDependency: 1
   version: 3.0.40
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.ide.rider@e4950c6d131b
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.ide.rider@e4950c6d131b"
   assetPath: Packages/com.unity.ide.rider
   name: com.unity.ide.rider
   displayName: JetBrains Rider Editor
@@ -2154,9 +2665,6 @@ m_ResolvedPackages:
     - 3.0.40
     - 3.1.0
     compatible:
-    - 3.0.36
-    - 3.0.37
-    - 3.0.38
     - 3.0.39
     - 3.0.40
     - 3.1.0
@@ -2194,7 +2702,7 @@ m_ResolvedPackages:
     revision: ac65c165e102e0e3a75f1448b8578d29ba0eaf58
     path: 
   unityLifecycle:
-    version: 3.0.36
+    version: 3.0.39
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -2207,25 +2715,36 @@ m_ResolvedPackages:
     revision: 
   upmReserved: '{"changelog":"- Normalise paths for additional files for roslyn,
     fixes RIDER-136169 Roslyn process gets stuck"}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
   fingerprint: e4950c6d131b925f19dd0b34bdf800110120f8de
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 3.0.36
-    minimumUnityVersion: 2021.3.0a1
+    minimumPackageVersion: 3.0.39
+    minimumUnityVersion: 2021.3
   compliance:
     status: 0
     violation:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.editorcoroutines@1.0.1
+- packageId: com.unity.editorcoroutines@1.1.0
   testable: 0
   isDirectDependency: 0
-  version: 1.0.1
+  version: 1.1.0
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.editorcoroutines@54394ed3283c
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.editorcoroutines@87a15ed012c2"
   assetPath: Packages/com.unity.editorcoroutines
   name: com.unity.editorcoroutines
   displayName: Editor Coroutines
@@ -2236,7 +2755,7 @@ m_ResolvedPackages:
   category: 
   type: 
   description: 'The editor coroutines package allows developers to start constructs
-    similar to Unity''s monobehaviour based coroutines within the editor using abitrary
+    similar to Unity''s monobehaviour based coroutines within the editor using arbitrary
     objects. '
   errors: []
   versions:
@@ -2251,10 +2770,8 @@ m_ResolvedPackages:
     - 1.0.1
     - 1.1.0
     compatible:
-    - 1.0.0
-    - 1.0.1
     - 1.1.0
-    recommended: 1.0.1
+    recommended: 1.1.0
     deprecated: []
   dependencies: []
   resolvedDependencies: []
@@ -2277,16 +2794,16 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638929288706330000
-  documentationUrl: 
+  datePublishedTicks: 639107374596640000
+  documentationUrl: https://docs.unity3d.com/Packages/com.unity.editorcoroutines@1.1/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.editorcoroutines.git
-    revision: f67fc9992bbc7a553b17375de53a8b2db136528e
+    revision: fe3477fa8c73dfd5e2e03a4960fff28d1b2c7cf1
     path: 
   unityLifecycle:
-    version: 1.0.0
+    version: 1.1.0
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -2297,26 +2814,41 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: 
+  upmReserved: '{"changelog":"### Changed\n - Fixed an issue with nested coroutines
+    where unsubscribing from inside a coroutine could thow a NullReferenceException,
+    case [UUM-122753](https://issuetracker.unity3d.com/issues/the-coroutine-still-executes-for-one-frame-and-throws-a-nullreferenceexception-when-its-stopped-from-editorapplication-dot-update).\n
+    - Improved documentation for the EditorCoroutine class.\n - Increased the minimum
+    Unity version required to 2022LTS."}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: 54394ed3283c1d492d6a80602b05b04bd0863f8b
+  fingerprint: 87a15ed012c21ed5d88f4ba868a5b1948294627b
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 1.0.0
-    minimumUnityVersion: 2018.1.0a1
+    minimumPackageVersion: 1.1.0
+    minimumUnityVersion: 2022.3
   compliance:
     status: 0
     violation:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.performance.profile-analyzer@1.2.4
+- packageId: com.unity.performance.profile-analyzer@1.3.4
   testable: 0
   isDirectDependency: 0
-  version: 1.2.4
+  version: 1.3.4
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.performance.profile-analyzer@0516b3a47353
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.performance.profile-analyzer@418130329099"
   assetPath: Packages/com.unity.performance.profile-analyzer
   name: com.unity.performance.profile-analyzer
   displayName: Profile Analyzer
@@ -2359,17 +2891,11 @@ m_ResolvedPackages:
     - 1.4.1
     - 1.4.2
     compatible:
-    - 1.2.3
-    - 1.2.4
-    - 1.3.0
-    - 1.3.1
-    - 1.3.2
-    - 1.3.3
     - 1.3.4
     - 1.4.0
     - 1.4.1
     - 1.4.2
-    recommended: 1.2.4
+    recommended: 1.3.4
     deprecated: []
   dependencies: []
   resolvedDependencies: []
@@ -2389,16 +2915,16 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638950052407930000
-  documentationUrl: https://docs.unity3d.com/Packages/com.unity.performance.profile-analyzer@1.2/manual/index.html
+  datePublishedTicks: 639107212394660000
+  documentationUrl: https://docs.unity3d.com/Packages/com.unity.performance.profile-analyzer@1.3/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.performance.profile-analyzer.git
-    revision: 835e61d94bd201d0dea5763dff75e86b6b61de29
+    revision: 2b7a0e832ced04e744605b8b938cc55b16ad84f8
     path: 
   unityLifecycle:
-    version: 1.2.3
+    version: 1.3.4
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -2409,27 +2935,39 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Fixed\n\n* Fixed minimum supported version in documentation.\n*
-    Fixed PROFB-199; Unchecking ''Hide Removed Markers'' doesn''t work."}'
+  upmReserved: '{"changelog":"### Fixed\n* Fix for UUM-138420 - Frame time values
+    differ between Profiler and Profile Analyzer when comparing the same marker on
+    the same frame."}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: 0516b3a4735349f9de36a7f42feb9f0c92ef7bfa
+  fingerprint: 41813032909958a6281861a5c3afd259645dbf78
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 1.2.3
-    minimumUnityVersion: 2020.3.0a1
+    minimumPackageVersion: 1.3.4
+    minimumUnityVersion: 2021.3
   compliance:
     status: 0
     violation:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.testtools.codecoverage@1.2.7
+- packageId: com.unity.testtools.codecoverage@1.3.0
   testable: 0
   isDirectDependency: 0
-  version: 1.2.7
+  version: 1.3.0
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.testtools.codecoverage@e4e5058206c0
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.testtools.codecoverage@19a841221620"
   assetPath: Packages/com.unity.testtools.codecoverage
   name: com.unity.testtools.codecoverage
   displayName: Code Coverage
@@ -2481,19 +3019,17 @@ m_ResolvedPackages:
     - 1.2.7
     - 1.3.0
     compatible:
-    - 1.2.6
-    - 1.2.7
     - 1.3.0
-    recommended: 1.2.7
+    recommended: 1.3.0
     deprecated: []
   dependencies:
   - name: com.unity.test-framework
-    version: 1.0.16
+    version: 1.4.5
   - name: com.unity.settings-manager
-    version: 1.0.1
+    version: 2.0.0
   resolvedDependencies:
   - name: com.unity.test-framework
-    version: 1.5.1
+    version: 1.6.0
   - name: com.unity.ext.nunit
     version: 2.0.5
   - name: com.unity.modules.imgui
@@ -2501,7 +3037,7 @@ m_ResolvedPackages:
   - name: com.unity.modules.jsonserialize
     version: 1.0.0
   - name: com.unity.settings-manager
-    version: 2.1.0
+    version: 2.1.1
   keywords:
   - test
   - coverage
@@ -2522,16 +3058,16 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638932757879800000
-  documentationUrl: https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.2/manual/index.html
+  datePublishedTicks: 639045470066020000
+  documentationUrl: https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.3/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.testtools.codecoverage.git
-    revision: 959db8ff97eedf9b211ad5cf320b87ac01f1e90f
+    revision: f588d79b844a1f4a1cead85842bdf64782dd741a
     path: 
   unityLifecycle:
-    version: 1.2.6
+    version: 1.3.0
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -2542,31 +3078,60 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Fixes\n- Documentation: Fixed formatting in [Using
-    Code Coverage in batchmode](https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.2/manual/CoverageBatchmode.html)
-    page (case [COV-40](https://issuetracker.unity3d.com/issues/docs-formatting-in-using-code-coverage-in-batchmode-docs-page-is-incorrect)).\n-
-    Removed the references to the deprecated FindObjectOfType method in the *Asteroids
-    sample project* (case [COV-42](https://issuetracker.unity3d.com/issues/sample-project-is-using-obsolete-findobjectoftype-method-which-causes-multiple-warnings-in-console-when-it-is-imported)).\n-
-    Added missing logs for the ReportGenerator (case [COV-46](https://issuetracker.unity3d.com/issues/code-coverage-package-does-not-report-some-of-the-internal-reportgenerator-errors))."}'
+  upmReserved: '{"changelog":"### Fixes\n\n- Fixed the filtering and reporting of
+    package''s paths that were reported relative to the current project instead of
+    absolute.\n- Fixed a NullReferenceException that could occur while computing
+    cyclomatic complexity.\n- Fixed references to the deprecated EditorAnalytics
+    methods for release streams from 6000.0 or newer (case [COV-44](https://issuetracker.unity3d.com/issues/sample-editoranalytics-warning-when-enabilg-code-coverage-in-the-sample-project))\n-
+    Fixed playmode tests failing in the _Asteroids sample project_ (case [COV-54](https://issuetracker.unity3d.com/issues/multiple-tests-are-failing-in-the-code-coverage-sample-asteroids-project))\n-
+    Fixed pink materials to be rendered for URP in _Asteroids sample project_\n-
+    Updated the Input System in _Asteroids sample project_ to use the new Input System
+    package instead of the legacy one (case [COV-52](https://issuetracker.unity3d.com/issues/asteroids-sample-project-is-not-updated-for-the-new-unity-streams))\n-
+    Fixed _assembliesInclude_/_assembliesExclude_ parsing in `filtersFromFile` when
+    running in the command line in `non-batchmode`\n\n### Changes\n\n- Raised the
+    minimum supported Unity version for the Code Coverage package to 2021.3 and updated
+    the codebase to align with this new dependency.\n- Updated dependency packages
+    versions: `com.unity.test-framework` to v1.4.5 and `com.unity.settings-manager`
+    to v2.0.0.\n- The entries in the `pathFilters` option in _-coverageOptions_ are
+    now processed in order so a subset path can be included even if the parent path
+    is excluded. Previously all exclusions were processed before any inclusions.\n-
+    Removed the `CoverageFormat` class, as there are currently no plans to support
+    any other raw coverage formats other than OpenCover.\n\n### Improvements\n\n-
+    Reduced the needed time to apply path filtering during the report generation.\n-
+    Migrated Mono APIs to CoreCLR-compatible APIs.\n- Documentation: Added a note
+    about the Input System package dependency in the [Code Coverage tutorial](https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.3/manual/Quickstart.html)
+    page.\n- Documentation: Fixed broken links in the [Code Coverage tutorial](https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.3/manual/Quickstart.html)
+    page."}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: e4e5058206c0366fe007d33a3e2ba7e3db89bc1b
+  fingerprint: 19a8412216200955baa50132d98cb9fe4770e401
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 1.2.6
-    minimumUnityVersion: 2019.3.0a1
+    minimumPackageVersion: 1.3.0
+    minimumUnityVersion: 2021.3
   compliance:
     status: 0
     violation:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.settings-manager@2.1.0
+- packageId: com.unity.settings-manager@2.1.1
   testable: 0
   isDirectDependency: 0
-  version: 2.1.0
+  version: 2.1.1
   source: 1
-  resolvedPath: C:\Users\6310411\Downloads\RobotExplorateur3D_Semaine9\Library\PackageCache\com.unity.settings-manager@41738c275190
+  resolvedPath: "C:\\Users\\kyrav\\OneDrive\\Documents\\JeuxVid\xE9osFinal\\SaveTheLab\\Library\\PackageCache\\com.unity.settings-manager@0b8638c5ce86"
   assetPath: Packages/com.unity.settings-manager
   name: com.unity.settings-manager
   displayName: Settings Manager
@@ -2592,7 +3157,6 @@ m_ResolvedPackages:
     - 2.1.0
     - 2.1.1
     compatible:
-    - 2.1.0
     - 2.1.1
     recommended: 2.1.1
     deprecated: []
@@ -2612,9 +3176,9 @@ m_ResolvedPackages:
       violations: []
   hideInEditor: 1
   entitlements:
-    licensingModel: 0
+    licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638792046006940000
+  datePublishedTicks: 638956174685890000
   documentationUrl: https://docs.unity3d.com/Packages/com.unity.settings-manager@2.1/manual/index.html
   hasRepository: 1
   repository:
@@ -2623,7 +3187,7 @@ m_ResolvedPackages:
     revision: 6eb5ed85eaf3276cc09f0cc4fc3311c72f0fc196
     path: 
   unityLifecycle:
-    version: 2.1.0
+    version: 2.1.1
     nextVersion: 
     recommendedVersion: 
     isDeprecated: 0
@@ -2637,17 +3201,28 @@ m_ResolvedPackages:
   upmReserved: '{"changelog":"### Changes\n\n- Enable Auto Reference on main assembly.\n\n###
     Bug Fixes\n\n- [case: PBLD-56] Added tooltip to \"Options\" gear icon to specify
     that context menu items are relevant only to the selected category."}'
+  signature:
+    status: 1
+    reason: Signature is ok
+    attestation:
+      format: archive
+      publishingChannel: unity
+      entitlementKeys: []
+      ownerOrgName: 
+      ownerOrgId: 
+      publisherName: 
+    errorCode: 
   assetStore:
     productId: 
-  fingerprint: 41738c27519039c335849eb78949382f4d7a3544
+  fingerprint: 0b8638c5ce86009d785da17b17aaf629047f64ce
   editorCompatibility:
     compatibilityLevel: 0
-    minimumPackageVersion: 2.1.0
-    minimumUnityVersion: 2022.3.0a1
+    minimumPackageVersion: 2.1.1
+    minimumUnityVersion: 2022.3
   compliance:
     status: 0
     violation:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-m_BuiltInPackagesHash: 7a6d47c3a6265dfa10eb48c4774f6b83d9f0e67b
+m_BuiltInPackagesHash: d293ce4cdf6a3435d32d8a2c6f784e86e808ce3a
