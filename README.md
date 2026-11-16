@@ -1,15 +1,53 @@
-# Robot explorateur 3D  Semaine 9
+# Save The Lab - Projet Final jeux vidéos
+## 1. Informations générales
 
-Projet pédagogique pour Unity 6000.2.5f1.
+- **Nom de l'équipe :** SaveTheLab
+- **Membres :** Kyra Valiquette
+- **Titre provisoire du jeu :** SaveTheLab
+- **Version de Unity :** 6000.4.5f1
 
-## Démarrage
+## 2. Description du jeu
 
-1. Ajouter ce dossier dans Unity Hub.
-2. Ouvrir le projet avec Unity 6000.2.5f1.
-3. Attendre la compilation.
-4. Utiliser `Outils > Semaine 9 - 3D > Construire le prototype jouable`.
-5. Ouvrir la scène générée dans `Assets/Semaine8_Generee/Scenes` si nécessaire.
+Ce projet consiste en la création d'un prototype de jeu vidéo en 3D. Le joueur contrôle un robot qui doit explorer un environnement, interagir avec certains éléments et éviter les dangers présents dans le niveau.
 
-Le constructeur reprend le niveau de la Semaine 8 et ajoute le contrôleur Rigidbody, la caméra suiveuse, la collecte, le gestionnaire, la porte, la zone dangereuse et l'interrupteur activé avec E.
+## 3. Commandes du personnage
 
-Les étudiants doivent réaliser leur propre variante manuellement avant d'utiliser le constructeur comme outil de vérification.
+| Action | Commande |
+|---|---|
+| Avancer | W |
+| Reculer | S |
+| Aller à gauche | A |
+| Aller à droite | D |
+| Regarder autour | Souris |
+| Libérer le curseur | Échap |
+| Verrouiller le curseur | Clic gauche |
+
+## 4. Interactions présentes dans le prototype
+
+Le prototype comprend les interactions suivantes :
+
+- **Déplacement du personnage :** Le joueur peut se déplacer dans l'environnement 3D à l'aide du clavier et regarder autour de lui avec la souris.
+- **Collecte de crystaux :** Le joueur peut ramasser des crystaux dispersées dans le niveau. Un compteur permet de suivre le nombre de crystaux collectées.
+- **Porte de sortie :** Une porte reste fermée jusqu'à ce que le joueur ait collecté le nombre de crystaux requis. Une fois l'objectif atteint, la porte s'ouvre.
+- **Zone dangereuse :** Si le joueur entre en contact avec une zone dangereuse, il est téléporté à son point de réapparition.
+- **Ennemi :** Un robot ennemi patrouille entre plusieurs points de passage. Lorsqu'il détecte le joueur à proximité, il le poursuit. Si le joueur s'éloigne suffisamment, l'ennemi reprend sa patrouille. Si l'ennemi rattrape le joueur, celui-ci réapparaît à son point de départ.
+
+## 5. Répartition du travail
+
+| Membre | Responsabilités |
+|---|---|
+| Kyra Valiquette | Tout |
+
+## 6. Ressources externes utilisées
+
+Les ressources externes utilisées dans le projet comprennent les modèles 3D, les textures, les effets sonores, les musiques et les autres éléments provenant de sources externes.
+
+| Ressource | Source / Lien | Utilisation |
+|---|---|---|
+| Minimal Scifi Pack | https://assetstore.unity.com/publishers/114715 | Textures, détails, décorations |
+| Translucent Crystals | https://assetstore.unity.com/packages/3d/environments/fantasy/translucent-crystals-106274 | Les crystaux qu'il faut collecter |
+
+
+## 7. Problèmes connus
+
+- Aucun problèmes connus a ce jour.

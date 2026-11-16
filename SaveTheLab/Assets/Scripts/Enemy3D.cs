@@ -19,6 +19,7 @@ public class Ennemi3D : MonoBehaviour
     private CharacterController controleurJoueur;
 
     private int indexWaypoint = 0;
+    private int direction = 1;
     private bool poursuitJoueur = false;
 
     private void Start()
@@ -63,6 +64,7 @@ public class Ennemi3D : MonoBehaviour
         }
     }
 
+    
     private void Patrouiller()
     {
         Transform cible = waypoints[indexWaypoint];
@@ -76,14 +78,20 @@ public class Ennemi3D : MonoBehaviour
 
         if (distance < 0.2f)
         {
-            indexWaypoint++;
+            indexWaypoint += direction;
 
-            if (indexWaypoint >= waypoints.Length)
+            // Reverse direction at either endpoint.
+            if (indexWaypoint >= waypoints.Length - 1)
             {
-                indexWaypoint = 0;
+                direction = -1;
+            }
+            else if (indexWaypoint <= 0)
+            {
+                direction = 1;
             }
         }
     }
+
 
     private void PoursuivreJoueur()
     {
