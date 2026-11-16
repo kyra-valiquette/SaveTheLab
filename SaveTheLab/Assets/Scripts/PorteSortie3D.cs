@@ -36,17 +36,15 @@ public class PorteSortie3D : MonoBehaviour
     }
 
     private void Start()
-    {
-
+{
         if (battant == null)
         {
             return;
         }
 
         positionFermee = battant.localPosition;
+        positionOuverte = positionFermee + decalageOuverture;
 
-        positionOuverte =
-            positionFermee + decalageOuverture;
     }
 
     private void Update()
