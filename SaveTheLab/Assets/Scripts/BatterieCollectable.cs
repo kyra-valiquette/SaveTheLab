@@ -16,7 +16,7 @@ public class BatterieCollectable : MonoBehaviour
     // Ce gestionnaire contient la méthode AjouterBatterie()
     // qui permet de comptabiliser les batteries ramassées.
     private GestionnaireJeu3D gestionnaire;
-
+    [SerializeField] private GameObject effetCollecte;
     // Variable booléenne indiquant si la batterie
     // a déjà été collectée.
     // Par défaut, sa valeur est false.
@@ -69,6 +69,15 @@ public class BatterieCollectable : MonoBehaviour
         // Cette méthode peut mettre à jour le compteur
         // et l'interface utilisateur.
         gestionnaire.AjouterBatterie();
+        
+        if (effetCollecte != null)
+{
+            Instantiate(
+                effetCollecte,
+                transform.position,
+                Quaternion.identity
+            );
+        }
 
         // Détruire l'objet batterie dans la scène.
         // La batterie disparaît après sa collecte.

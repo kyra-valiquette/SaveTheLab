@@ -46,6 +46,8 @@ Les ressources externes utilisées dans le projet comprennent les modèles 3D, l
 |---|---|---|
 | Minimal Scifi Pack | https://assetstore.unity.com/publishers/114715 | Textures, détails, décorations |
 | Translucent Crystals | https://assetstore.unity.com/packages/3d/environments/fantasy/translucent-crystals-106274 | Les crystaux qu'il faut collecter |
+| Interrupteur liés aux crystaux | | |
+| Ennemi | | |
 
 
 ## 7. Problèmes connus

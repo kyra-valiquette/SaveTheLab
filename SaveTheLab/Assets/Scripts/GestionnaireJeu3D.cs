@@ -1,4 +1,5 @@
 
+using TMPro;
 using UnityEngine;
 
 // Ce script représente le gestionnaire principal du jeu.
@@ -19,11 +20,11 @@ public class GestionnaireJeu3D : MonoBehaviour
     // SerializeField permet de modifier cette valeur
     // directement dans l'Inspector de Unity.
     [SerializeField] private int objectifBatteries = 3;
-
     // Référence à la porte de sortie du niveau.
     //
     // Cette variable permet au gestionnaire
     // de communiquer avec le script PorteSortie3D.
+    [SerializeField] private TextMeshProUGUI textCrystaux;
     [SerializeField] private PorteSortie3D porte;
 
     // Propriété contenant le nombre de batteries collectées.
@@ -33,6 +34,19 @@ public class GestionnaireJeu3D : MonoBehaviour
     //
     // Par défaut, un entier est initialisé à 0.
     public int BatteriesCollectees { get; private set; }
+
+    private void Start()
+    {
+        // Vérifier si la porte de sortie a été assignée
+        // dans l'Inspector de Unity.
+        if (porte == null)
+        {
+            Debug.LogWarning(
+                "Aucune porte de sortie n'a été assignée " +
+                "dans l'Inspector de GestionnaireJeu3D."
+            );
+        }
+    }
 
     // Méthode publique permettant de configurer
     // le gestionnaire pendant l'exécution du jeu.
@@ -44,10 +58,6 @@ public class GestionnaireJeu3D : MonoBehaviour
     {
         // Enregistrer la référence à la porte.
         porte = porteAssociee;
-
-        // Définir le nombre de batteries nécessaires
-        // pour atteindre l'objectif du niveau.
-        objectifBatteries = objectif;
     }
 
     // Méthode publique appelée lorsqu'une batterie
@@ -69,10 +79,7 @@ public class GestionnaireJeu3D : MonoBehaviour
         // des variables dans une chaîne de caractères.
         //
         // Exemple : Batteries : 2/3
-        Debug.Log(
-            $"Batteries : {BatteriesCollectees}/{objectifBatteries}"
-        );
-
+        textCrystaux.text = $"{BatteriesCollectees} / {objectifBatteries}";
         // Vérifier deux conditions :
         //
         // 1. Le nombre de batteries collectées

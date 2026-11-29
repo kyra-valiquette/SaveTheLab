@@ -6,10 +6,12 @@ public class Ennemi3D : MonoBehaviour
     [Header("Patrouille")]
     [SerializeField] private Transform[] waypoints;
     [SerializeField] private float vitessePatrouille = 2f;
+    [SerializeField] private Animator animator;
 
     [Header("Poursuite")]
-    [SerializeField] private float rayonDetection = 4f;
-    [SerializeField] private float vitessePoursuite = 4f;
+    [SerializeField] private float rayonDetection = 10f;
+    [SerializeField] private float rayonPerte = 14f;
+    [SerializeField] private float vitessePoursuite = 5f;
     [SerializeField] private float distanceCapture = 1.2f;
 
     [Header("Joueur")]
@@ -34,28 +36,43 @@ public class Ennemi3D : MonoBehaviour
             controleurJoueur =
                 objetJoueur.GetComponent<CharacterController>();
         }
+
+        if (animator == null)
+        {
+            animator = GetComponentInChildren<Animator>();
+        }
     }
 
     private void Update()
     {
-        if (joueur == null || waypoints.Length == 0)
+        if (joueur == null || waypoints == null || waypoints.Length == 0)
             return;
 
-        float distanceJoueur = Vector3.Distance(
-            transform.position,
-            joueur.position
-        );
+        Vector3 directionJoueur = joueur.position - transform.position;
+        directionJoueur.y = 0f;
+        float distanceJoueur = directionJoueur.magnitude;
 
-        // Vérifier si le joueur est à proximité.
-        poursuitJoueur = distanceJoueur <= rayonDetection;
+        // Detection et maintien de la poursuite.
+        if (!poursuitJoueur && distanceJoueur <= rayonDetection)
+        {
+            poursuitJoueur = true;
+        }
+        else if (poursuitJoueur && distanceJoueur >= rayonPerte)
+        {
+            poursuitJoueur = false;
+        }
 
         if (poursuitJoueur)
         {
+            animator.SetFloat("Speed", 1f);
+
             PoursuivreJoueur();
 
-            if (distanceJoueur <= distanceCapture)
+            if (distanceJoueur <= distanceCapture && ReapparaitreJoueur())
             {
-                ReapparaitreJoueur();
+                poursuitJoueur = false;
+                indexWaypoint = TrouverWaypointLePlusProche();
+                return;
             }
         }
         else
@@ -64,34 +81,64 @@ public class Ennemi3D : MonoBehaviour
         }
     }
 
-    
     private void Patrouiller()
     {
+        animator.SetFloat("Speed", 0.5f);
+
         Transform cible = waypoints[indexWaypoint];
 
         DeplacerVers(cible.position, vitessePatrouille);
 
-        float distance = Vector3.Distance(
-            transform.position,
-            cible.position
-        );
+        Vector3 distanceVersCible = cible.position - transform.position;
+        distanceVersCible.y = 0f;
 
-        if (distance < 0.2f)
+        if (distanceVersCible.magnitude < 0.2f)
         {
+            animator.SetFloat("Speed", 0f);
+
+            if (waypoints.Length == 1)
+                return;
+
             indexWaypoint += direction;
 
-            // Reverse direction at either endpoint.
             if (indexWaypoint >= waypoints.Length - 1)
             {
+                indexWaypoint = waypoints.Length - 1;
                 direction = -1;
             }
             else if (indexWaypoint <= 0)
             {
+                indexWaypoint = 0;
                 direction = 1;
             }
         }
     }
 
+    private int TrouverWaypointLePlusProche()
+    {
+        int waypointLePlusProche = 0;
+        float distanceMinimale = float.MaxValue;
+
+        for (int i = 0; i < waypoints.Length; i++)
+        {
+            Vector3 distance = waypoints[i].position - transform.position;
+            distance.y = 0f;
+            float distanceCarree = distance.sqrMagnitude;
+
+            if (distanceCarree < distanceMinimale)
+            {
+                distanceMinimale = distanceCarree;
+                waypointLePlusProche = i;
+            }
+        }
+
+        if (waypointLePlusProche == 0)
+            direction = 1;
+        else if (waypointLePlusProche == waypoints.Length - 1)
+            direction = -1;
+
+        return waypointLePlusProche;
+    }
 
     private void PoursuivreJoueur()
     {
@@ -100,9 +147,8 @@ public class Ennemi3D : MonoBehaviour
 
     private void DeplacerVers(Vector3 destination, float vitesse)
     {
+        destination.y = transform.position.y;
         Vector3 direction = destination - transform.position;
-
-        direction.y = 0f;
 
         if (direction.sqrMagnitude > 0.001f)
         {
@@ -122,10 +168,10 @@ public class Ennemi3D : MonoBehaviour
         }
     }
 
-    private void ReapparaitreJoueur()
+    private bool ReapparaitreJoueur()
     {
         if (controleurJoueur == null || pointSpawn == null)
-            return;
+            return false;
 
         controleurJoueur.enabled = false;
 
@@ -136,5 +182,6 @@ public class Ennemi3D : MonoBehaviour
             pointSpawn.rotation;
 
         controleurJoueur.enabled = true;
+        return true;
     }
 }
