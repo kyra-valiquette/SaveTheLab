@@ -1,5 +1,4 @@
 
-using TMPro;
 using UnityEngine;
 
 // Ce script représente le gestionnaire principal du jeu.
@@ -24,7 +23,7 @@ public class GestionnaireJeu3D : MonoBehaviour
     //
     // Cette variable permet au gestionnaire
     // de communiquer avec le script PorteSortie3D.
-    [SerializeField] private TextMeshProUGUI textCrystaux;
+    [SerializeField] private Interface3D interfaceJeu;
     [SerializeField] private PorteSortie3D porte;
 
     // Propriété contenant le nombre de batteries collectées.
@@ -35,17 +34,13 @@ public class GestionnaireJeu3D : MonoBehaviour
     // Par défaut, un entier est initialisé à 0.
     public int BatteriesCollectees { get; private set; }
 
+    private int frameObjectifAtteint = -1;
+    private bool niveauTermine;
+
     private void Start()
     {
-        // Vérifier si la porte de sortie a été assignée
-        // dans l'Inspector de Unity.
-        if (porte == null)
-        {
-            Debug.LogWarning(
-                "Aucune porte de sortie n'a été assignée " +
-                "dans l'Inspector de GestionnaireJeu3D."
-            );
-        }
+        if (interfaceJeu != null)
+            interfaceJeu.Initialiser(objectifBatteries);
     }
 
     // Méthode publique permettant de configurer
@@ -56,8 +51,10 @@ public class GestionnaireJeu3D : MonoBehaviour
     // objectif : nombre de batteries à collecter.
     public void Configurer(PorteSortie3D porteAssociee, int objectif)
     {
-        // Enregistrer la référence à la porte.
         porte = porteAssociee;
+        objectifBatteries = objectif;
+        if (interfaceJeu != null)
+            interfaceJeu.ActualiserCrystals(BatteriesCollectees, objectifBatteries);
     }
 
     // Méthode publique appelée lorsqu'une batterie
@@ -72,32 +69,30 @@ public class GestionnaireJeu3D : MonoBehaviour
         // BatteriesCollectees = BatteriesCollectees + 1;
         BatteriesCollectees++;
 
-        // Afficher le nombre de batteries collectées
-        // dans la fenêtre Console de Unity.
-        //
-        // Le symbole $ permet d'insérer directement
-        // des variables dans une chaîne de caractères.
-        //
-        // Exemple : Batteries : 2/3
-        textCrystaux.text = $"{BatteriesCollectees} / {objectifBatteries}";
-        // Vérifier deux conditions :
-        //
-        // 1. Le nombre de batteries collectées
-        //    est supérieur ou égal à l'objectif.
-        //
-        // 2. Une référence à la porte existe.
-        //
-        // L'opérateur && signifie ET logique.
-        // Les deux conditions doivent être vraies.
+        if (BatteriesCollectees >= objectifBatteries && frameObjectifAtteint < 0)
+            frameObjectifAtteint = Time.frameCount;
+
+        if (interfaceJeu != null)
+            interfaceJeu.ActualiserCrystals(BatteriesCollectees, objectifBatteries);
+
         if (BatteriesCollectees >= objectifBatteries
             && porte != null)
         {
-            // Appeler la méthode Ouvrir()
-            // du script PorteSortie3D.
-            //
-            // Cette méthode déclenche l'ouverture
-            // de la porte de sortie.
             porte.Ouvrir();
         }
+    }
+
+    public void TerminerNiveau()
+    {
+        if (BatteriesCollectees < objectifBatteries
+            || Time.frameCount <= frameObjectifAtteint
+            || niveauTermine)
+            return;
+
+        if (interfaceJeu == null)
+            return;
+
+        niveauTermine = true;
+        interfaceJeu.AfficherOutro();
     }
 }

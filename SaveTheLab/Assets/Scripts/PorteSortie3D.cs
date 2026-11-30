@@ -20,6 +20,7 @@ public class PorteSortie3D : MonoBehaviour
     private Vector3 decalageOuverture = new Vector3(0f, 3f, 0f);
 
     [SerializeField] private float vitesse = 2f;
+    [SerializeField] private GestionnaireJeu3D gestionnaire;
 
     private Vector3 positionFermee;
 
@@ -65,5 +66,32 @@ public class PorteSortie3D : MonoBehaviour
     public void Ouvrir()
     {
         ouverte = true;
+    }
+
+    private void OnTriggerEnter(Collider autre)
+    {
+        VerifierFinNiveau(autre);
+    }
+
+    private void OnTriggerStay(Collider autre)
+    {
+        VerifierFinNiveau(autre);
+    }
+
+    private void VerifierFinNiveau(Collider autre)
+    {
+        CharacterController joueur =
+            autre.GetComponentInParent<CharacterController>();
+
+        if (joueur == null || !joueur.CompareTag("Player"))
+            return;
+
+        if (gestionnaire == null)
+        {
+            Debug.LogError("Aucun gestionnaire de jeu n'est assigné à la porte de sortie.", this);
+            return;
+        }
+
+        gestionnaire.TerminerNiveau();
     }
 }
