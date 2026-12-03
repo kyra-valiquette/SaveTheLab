@@ -31,6 +31,7 @@ Le prototype comprend les interactions suivantes :
 - **Porte de sortie :** Une porte reste fermée jusqu'à ce que le joueur ait collecté le nombre de crystaux requis. Une fois l'objectif atteint, la porte s'ouvre.
 - **Zone dangereuse :** Si le joueur entre en contact avec une zone dangereuse, il est téléporté à son point de réapparition.
 - **Ennemi :** Un robot ennemi patrouille entre plusieurs points de passage. Lorsqu'il détecte le joueur à proximité, il le poursuit. Si le joueur s'éloigne suffisamment, l'ennemi reprend sa patrouille. Si l'ennemi rattrape le joueur, celui-ci réapparaît à son point de départ.
+- **Interface de mission :** Un écran d'introduction permet de démarrer la partie. À la fin de la mission, un écran de réussite s'affiche et permet de recommencer.
 
 ## 5. Répartition du travail
 
