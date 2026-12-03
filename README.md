@@ -47,10 +47,10 @@ Les ressources externes utilisées dans le projet comprennent les modèles 3D, l
 |---|---|---|
 | Minimal Scifi Pack | https://assetstore.unity.com/publishers/114715 | Textures, détails, décorations |
 | Translucent Crystals | https://assetstore.unity.com/packages/3d/environments/fantasy/translucent-crystals-106274 | Les crystaux qu'il faut collecter |
-| Interrupteur liés aux crystaux | | |
-| Ennemi | | |
+| Ennemi | https://assetstore.unity.com/packages/3d/characters/robots/3d-character-sci-fi-robots-bundle-227142 | L'ennemi qui te court après |
+| Animation ennemi | https://assetstore.unity.com/packages/3d/animations/human-basic-motions-free-154271 | L'animation du robot ennemi |
 
 
 ## 7. Problèmes connus
 
-- Aucun problèmes connus a ce jour.
+- L'écran first person quand tu maximize l'écran bug / lag.
